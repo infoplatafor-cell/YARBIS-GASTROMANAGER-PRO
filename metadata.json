@@ -1,0 +1,5 @@
+{
+  "name": "GastroManager Pro",
+  "description": "A comprehensive restaurant and bar management system handling inventory, recipes, point of sale, kitchen display, and delivery logistics.",
+  "requestFramePermissions": []
+}
